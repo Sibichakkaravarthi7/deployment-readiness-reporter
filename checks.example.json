@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "name": "Supported runtime",
+      "type": "node",
+      "minimumMajor": 22,
+      "fix": "Install Node.js 22 or later."
+    },
+    {
+      "name": "Release instructions",
+      "type": "file",
+      "path": "README.md",
+      "fix": "Include README.md in the checkout."
+    },
+    {
+      "name": "System path",
+      "type": "env",
+      "key": "PATH",
+      "fix": "Set PATH for the release process."
+    }
+  ]
+}

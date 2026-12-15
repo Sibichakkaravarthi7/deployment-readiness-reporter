@@ -1,0 +1,13 @@
+{
+  "name": "deployment-readiness-reporter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node reporter.mjs",
+    "test": "node --test"
+  }
+}
